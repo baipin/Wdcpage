@@ -5,10 +5,10 @@
  * content: 通知纯文本（不解析 HTML）
  */
 window.BAIPIN_HOME_NOTICE = {
-    enabled: false,
+    enabled: true,
     dismissible: true,
-    type: 'info',
-    content: 'As Microsoft Outlook gradually recoveries, my response for emails sent to i@dcw.hk is now available.'
+    type: 'error',
+    content: 'Baipin Blog (https://baipin.pw) is currently experiencing a security incident; We are in the process of restoring data.'
 };
 
 (() => {
