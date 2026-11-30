@@ -34,6 +34,15 @@ window.BAIPIN_HOME_PROJECTS = [
         status: 'active'
     },
     {
+        title: { zh: 'BaiGlass', en: 'BaiGlass' },
+        description: { zh: '结合Material Design 与 液态玻璃 的Wordpress主题.', en: 'A Material Design and liquid glass Wordpress Theme.' },
+        url: 'https://baipin.pw/projects/baiglass.html',
+        icon: 'web',
+        image: 'img/baiglass.jpeg',
+        imagePosition: 'left center',
+        status: 'active'
+    },
+    {
         title: { zh: '全球大学申请要求聚合', en: 'Global Universities Application Requirements List' },
         description: { zh: '根据各大排名综合的全球各大学的申请要求列表，支持以排名、学科排名、入学要求等检索。', en: 'A comprehensive list of application requirements for universities worldwide.' },
         url: 'https://ulist.baipon.com',
