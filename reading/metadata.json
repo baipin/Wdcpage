@@ -68,5 +68,15 @@
     "title": "Characterizing Mobile SoC for Accelerating Heterogeneous LLM Inference",
     "authors": "Chen, Le, Feng, Dahu, Feng, Erhu, Wang, Yingrui, Zhao, Rong, Xia, Yubin, Xu, Pinjie, Chen, Haibo",
     "date": "2025/01/11"
+  },
+  "2605.19049": {
+    "title": "KVBuffer: IO-aware Serving for Linear Attention",
+    "authors": "Zou, Longwei, Zhong, Lin",
+    "date": "2026/05/18"
+  },
+  "2609.32114": {
+    "title": "Empowering Hybrid Attention Models on NPUs",
+    "authors": "Zhang, Yinyuan, Xu, Daliang, Huang, Xiaolong, Yin, Wangsong, Ma, Yun, Xu, Mengwei, Huang, Gang",
+    "date": "2026/09/26"
   }
 }
