@@ -27,7 +27,7 @@ window.BAIPIN_HOME_PROJECTS = [
     {
         title: { zh: '百品电台', en: 'Baipin Radio' },
         description: { zh: '轻量化在线客制化电台，支持批量导入电台源。', en: 'A lightweight customizable online radio with batch station import.' },
-        url: 'https://radio.baipon.com',
+        url: 'https://rapp.baipon.com',
         icon: 'radio',
         image: 'img/radio.jpg',
         imagePosition: 'left center',
